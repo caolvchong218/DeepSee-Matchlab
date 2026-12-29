@@ -16,6 +16,5 @@
 ## 测试及训练
 
 - python -B -X utf8 -m unittest test_local_series 通过 3 项队列、恢复和参数检查。
-- python -B -X utf8 -m unittest discover -s dual -p "test_*.py" 通过 7 项只读快照与模型注册检查。需要稳定版运行包。
 - python -B -X utf8 tune.py --smoke 跑完 32 局，收集 1,598 个决策，输出有限的非零增量，未覆盖原始权重。训练时的结果不能证明微调后胜率上升。
 - 未在这个发布快照重跑研究版全部 8,400 局。历史样本不发布。无正式服对局，无排位积分变化。

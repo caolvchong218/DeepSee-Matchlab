@@ -18,7 +18,6 @@ runtime/
   balusi-v1.5.0-thinking-preview-rev2/step-.../{engine,see,build,...}
   yiyou-v1.5.0/Windows-x64/active
   yiyou-v1.5.0/Windows-x64/step-.../{engine,see,build,...}
-  balusi-v1.5.0/Windows-x64/active    仅双模型只读小窗需要此稳定版
 ~~~
 
 ## 运行
@@ -48,8 +47,6 @@ python -B -X utf8 local_series.py --resume
 | rush.py、rush_pressure.py | 16 种方案筛选、留出样本、换边和套装对照、强攻实验 |
 | rush_verify.py | 抽样对照参考推理，检查套装面板变化 |
 | tune.py --smoke | 运行 32 局，更新 256 维出招头增量，不改上游权重 |
-| dual/compare.py、dual/choose.py、model_registry.py | 读取助手本地快照并比较两个模型的建议，只读 |
 
-双模型小窗单独使用 [巴鲁斯 1.5 稳定版](https://github.com/twangrbag/DeepSeer/releases/tag/balusi-v1.5.0) 与伊优 1.5。先用 python model_registry.py check 核对版本。运行 python dual/compare.py，在已有合法快照数据源时显示建议。它不会代替玩家执行动作。小窗可选的旧增量与 Rev2 实验输出不能混用。
 
 本仓库是从本地研究项目抽出的代码快照。未包含任何账号凭据、个人对局、桌面脚本、权重、游戏素材或第三方客户端。旧实验中涉及本地私人样本的成绩不作为本仓库复现承诺。

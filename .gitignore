@@ -12,5 +12,3 @@ private/
 __pycache__/
 *.pyc
 .ruff_cache/
-dual/state/
-models.json
